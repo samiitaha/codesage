@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.codesage/
+.env
+.env.local
+.DS_Store
+*.fixed.ts
+*.fixed.js

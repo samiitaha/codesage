@@ -1,0 +1,49 @@
+{
+  "name": "codesage",
+  "version": "1.0.0",
+  "description": "AI-Native Code Intelligence Platform · DAG-Aware · Auto-Patching · Zero-Config",
+  "type": "module",
+  "main": "codesage.ts",
+  "bin": {
+    "codesage": "./codesage.ts"
+  },
+  "scripts": {
+    "codesage": "tsx codesage.ts",
+    "test": "tsx tests/codesage.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai",
+    "gemini",
+    "code-review",
+    "static-analysis",
+    "sarif",
+    "ast",
+    "developer-tools",
+    "code-intelligence"
+  ],
+  "author": "Sami Taha <samiitaha>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samiitaha/codesage.git"
+  },
+  "dependencies": {
+    "@ai-sdk/gateway": "^4.0.152",
+    "@google/genai": "^3.6.1",
+    "ai": "^7.0.179",
+    "boxen": "^9.0.0",
+    "chalk": "^6.0.1",
+    "chokidar": "^6.0.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^15.1.0",
+    "dotenv": "^18.0.10",
+    "ora": "^10.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
